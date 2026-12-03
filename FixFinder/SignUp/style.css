@@ -1,0 +1,116 @@
+:root {
+    --primary-color: #260363;
+    --success-color: #28a745;
+    --error-color: #dc3545;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.container {
+    display: flex;
+    width: 800px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.form-container {
+    background-color: white;
+    padding: 40px;
+    width: 50%;
+}
+
+.form-container h2 {
+    color: var(--primary-color);
+    text-align: center;
+}
+
+.form-container p {
+    color: #666;
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-container label {
+    margin-top: 10px;
+}
+
+.form-container input {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.feedback {
+    font-size: 0.9em;
+    margin-top: 5px;
+    display: none;
+}
+
+.success {
+    color: var(--success-color);
+}
+
+.error {
+    color: var(--error-color);
+}
+
+.form-container .terms {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.form-container .terms input {
+    margin-right: 10px;
+}
+
+.form-container .terms a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.form-container button {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.form-container .login-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form-container .login-link a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.image-container {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container img {
+    max-width: 100%;
+    height: auto;
+}

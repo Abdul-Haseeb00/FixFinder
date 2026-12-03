@@ -1,0 +1,232 @@
+:root {
+    --primary-color: #260363;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    /* background-color: #fff; */
+    background-color: white;
+    color: #000;
+    line-height: 1.5;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    border-bottom: 1px solid #ccc;
+}
+
+.navbar .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.navbar nav .nav-button {
+    margin-right: 20px;
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+}
+
+.join-button {
+    background-color:var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.hero-text {
+    max-width: 65%;
+}
+
+.hero-text h1 {
+    font-size: 50px;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 25px;
+    margin-bottom: 30px;
+    color: #444;
+}
+
+.hero-buttons .tasker-button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    margin-right: 10px;
+    padding: 20px 20px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: 70vh;
+}
+
+.projects-section {
+    padding: 50px;
+    margin-right: 120px;
+}
+
+.projects-section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px;
+}
+
+.project-card {
+    border-radius: 5px;
+    background: #f5f5f5;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1), 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.project-card .project-image {
+    background: linear-gradient(to bottom, #9bd56e, #e5f4fe);
+    height: 120px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.project-card .project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.project-card h3 {
+    font-size: 18px;
+    color: #000;
+    margin-bottom: 10px;
+    height:60px;
+}
+
+.project-card p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.5;  
+    margin-bottom: 10px; 
+}
+.categories-section {
+    text-align: justify;
+    padding: 30px 20px;
+  }
+  
+ 
+  .categories-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-left: 30px;
+  }
+  
+ 
+  .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);
+    gap: 10px;
+    justify-items: center;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-right: 120px;
+  }
+  
+  
+  .category-item {
+    text-align: center;
+  }
+  
+  .category-item img {
+    width: 210px;
+    height: 210px;
+    border-radius: 50%; 
+    object-fit: cover; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+  }
+  
+  .category-item p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+  }
+ /* Style for the entire satisfaction section */
+ .satisfaction-section {
+    padding: 50px 20px;
+    background-color: #fff;
+}
+.satisfaction-section h1 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 40px;
+}
+.satisfaction-section .highlight {
+    color: #260363;
+}
+.satisfaction-section .cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.satisfaction-section .card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 300px;
+    flex: 1;
+    text-align: center;
+    transition: transform 0.3s;
+}
+.satisfaction-section .card:hover {
+    transform: translateY(-10px);
+}
+.satisfaction-section .card img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 20px;
+}
+.satisfaction-section .card h2 {
+    font-size: 24px;
+    color: #260363;
+    margin-bottom: 10px;
+}
+.satisfaction-section .card p {
+    font-size: 16px;
+    color: #555;
+}
