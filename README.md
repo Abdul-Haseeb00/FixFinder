@@ -246,22 +246,6 @@ erDiagram
 
 ---
 
-## 🐞 Known Issues & Roadmap
-
-<details open>
-<summary><b>🔴 Bugs that break flows</b></summary>
-
-| # | Problem | Where | Fix |
-|---|---|---|---|
-| 1 | **Customer accounts can't log in.** Sign-up writes to `users`, but login only checks `taskers` | `SignUP.php` / `Login.php` | Check both tables, or add a `role` column to a single `users` table |
-| 2 | **`taskers` table is never created.** `$tableSql` is built but `query()` is never called | `Tasker_Signup.php` | Add `$conn->query($tableSql)` |
-| 3 | **Database isn't created.** `CREATE DATABASE` is stored in `$sql` and never run, and the connection already needs the DB | `db.php` | Connect without a DB name, create it, then select it |
-| 4 | **Broken redirect for logged-out users** goes to `Tasks/login.php`, which doesn't exist | `TaskList.php` | `header("Location: ../Login/Login.php")` |
-| 5 | **Case-sensitive paths** break on Linux: `SignUp.php` vs file `SignUP.php`, `login.php` vs `Login.php`, table `TaskList` vs `tasklist` | `Login.php`, `Tasker_Signup.php`, `TaskList.php` | Make names match exactly |
-| 6 | **No `exit` after the login redirect**, and `session_start()` is called twice | `Login.php` | Add `exit;`, remove the second call |
-
-</details>
-
 <details>
 <summary><b>🟠 Security hardening</b></summary>
 
